@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.body{
+    overflow-x: hidden;
+}
+.btn{
+    height: 50px;
+    width: 50px;
+}
+.bottom-navigation {
+    column-gap: 30px;
+   
+    align-self: center;
+    top: 80px;
+}
+.bottom-navigation a{
+   font-size: 10px;
+   font-weight: bolder;
+}
+.list{
+    list-style-type: none;
+}
+.top-navigation{
+  position: absolute !important;
+    background-color: transparent !important;
+    width: 100%;
+    left: 0;
+    top: 20px;
+    z-index: 1000;
+    overflow-x: hidden;
+}
+.top-name{
+    position: relative !important;
+}
+.top-name1{
+    position: relative;
+    bottom: 100px;
+}
+.top-name2{
+    position: relative;
+    bottom: 50px;
+}
+.image2{
+    font-size: 10px;
+}
+.image3{
+    font-size: 50px;
+}
+.image4{
+    font-size: 10px;
+   border-radius: 30px;
+   border: none;
+    height: 30px;
+   width: 30%;  
+}
+.left-heading{
+    font-size:17px;
+}
+.left-heading2{
+    font-size: 10px;
+   border-radius: 30px;
+    height: 30px;
+    width: 20%;
+    border: none;
+    background-color: #65E685;
+    color: white;
+}
+.left-heading3{
+    font-size: 12px;
+   border-radius: 30px;
+    height: 40px;
+    width: 40%;
+    border: none;
+    background-color: #65E685;
+    color: white;
+}
+.left-heading6{
+    font-size: 12px;
+   border-radius: 30px;
+    height: 40px;
+    width: 10%;
+    border: none;
+    background-color: #65E685;
+    color: white;
+}
+.image-img2{
+    font-size: 50px;
+    top: 50px;
+}
+.image-img3{
+    font-size: 13px;
+}
+.image-img4{
+    font-size: 50px;
+    color:#65E685;
+}
+.position-4{
+    font-size: 20px;
+    color: #65E685;
+}
+.position-5{
+    font-size: 50px;
+    color: lightslategray;
+}
+.position-6{
+  font-size: 15px;
+  color: lightslategray;
+}
+.color-back{
+    background-color: #65E685;
+    height: 65vh;
+    width: 100%;
+}
+.eight{
+    height: 110px;
+     width: 110px;
+     position: relative;
+     z-index: 2;
+}
+.outer{
+    height: 250px;
+    width: 200px;
+    background-color:#F8F8F8;
+    z-index: 1;
+    padding-left: 0px;
+     padding-right: 0px;
+}
+.indore{
+    height: 20px;
+    background-color: #53D572;
+}
+.image9 img{
+   height: 95%;
+    width: 70%;
+   border-radius: 50%;
+}
+.top-image3{
+    background-image: url(../image/background/imgi_1_Untitled-1.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    overflow-x: hidden;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    position: fixed;
+    position: relative;
+}
+.text-top{
+    height: 50%;
+    width: 100%;
+}
+.image-last{
+    background-image: url(../image/background/imgi_1_water-conservation.jpg);
+    background-size: cover;
+  background-position: center;
+  overflow-x: hidden;
+    height: 70vh;
+    width: 100%;
+}
+.heading-name {
+  font-size: 30px;
+}
+.last-image{
+    background-image: url(../image/background/imgi_1_future-2.jpg);
+    background-size: cover;
+    height: 80vh;
+    width: 100%;
+    overflow-x: hidden;
+    background-position: center;
+}
+.logo{
+    height: 50px;
+    width: 100%; 
+}
+.end-side{
+    background-color:black;
+    height: 100%;
+    width: 100%;
+}
+
